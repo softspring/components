@@ -8,7 +8,7 @@
         "eslint": "^8.57.1",
         "globals": "^15.9.0",
         "bootstrap": "^5.3.3",
-        "sass": "^1.77.8"
+        "sass": "^2.1.0"
     },
     "symfony": {
         "importmap": {
